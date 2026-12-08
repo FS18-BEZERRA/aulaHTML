@@ -1,0 +1,38 @@
+/* Seletor global  */
+* {
+   margin: 0; /* espaçamento externo */
+   padding: 0; /* espaçamento interno */
+   border: 0;  
+   outline: 0;  /* linha fora da borda */
+   /* box-sizing: border-box; */
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Seletor de tag */
+body {
+    background-color: #f6faf7;
+}
+
+form {
+    /* margin: top right bottom left; */
+    /* margin: top-bottom left-right; */
+    /* margin: top left-right bottom; */
+    width: fit-content;
+    margin: 0 auto;
+    background-color: #f4f4f4;
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 16px 26px;
+}
+
+#titulo-form {
+    font-weight: 600;
+    font-size: 24px;
+}
+
+
+.field-dados-pessoais  label {
+    display: block;
+}
+
+
