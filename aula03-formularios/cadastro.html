@@ -4,90 +4,99 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cadastro</title>
-    <link rel="stylesheet" href="cadastro.css">
+    <link rel="stylesheet" href="cadastro.css" />
   </head>
   <body>
     <main>
+      <section class="section-links">
+        <nav>
+          <ul>
+            <li><a href="#">Cadastro</a></li>
+            <li><a href="./login.html">Login</a></li>
+          </ul>
+        </nav>
+      </section>
       <form>
         <fieldset class="field-dados-pessoais">
           <legend id="titulo-form" class="">Cadastro</legend>
           <div>
-            <legend>outro legend</legend>
             <label for="nome">Nome Completo</label>
             <input type="text" id="nome" required />
           </div>
-          <div>
-            <label for="email">Email</label>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              required
-              placeholder="email@exemplo.com"
-            />
-          </div>
-          <div>
-            <label for="nasc">Data de nascimento</label>
-            <input type="date" name="data_nascimento" id="nasc" >
-          </div>
-          <div>
-            <label for="celular">Celular</label>
-            <input type="text" id="celular" placeholder="(99) 9 9999-9999" />
-          </div>
-          <div>
-            <label for="senha">Senha</label>
-            <input
-              type="password"
-              name="senha"
-              id="senha"
-              required
-              minlength="8"
-            />
+          <div class="div-colunas-dados-pessoais">
+            <div>
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                required
+                placeholder="email@exemplo.com"
+              />
+            </div>
+            <div>
+              <label for="nasc">Data de nascimento</label>
+              <input type="date" name="data_nascimento" id="nasc" />
+            </div>
+            <div>
+              <label for="celular">Celular</label>
+              <input type="text" id="celular" placeholder="(99) 9 9999-9999" />
+            </div>
+            <div>
+              <label for="senha">Senha</label>
+              <input
+                type="password"
+                name="senha"
+                id="senha"
+                required
+                minlength="8"
+              />
+            </div>
           </div>
         </fieldset>
         <fieldset>
-          <legend>Nível de Programador</legend>
-          <div>
+          <legend class="legend-nivel">Nível de Programador</legend>
+          <div class="div-nivel-stacks">
             <input type="radio" name="nivel" id="junior" checked />
             <label for="junior">Júnior</label>
           </div>
-          <div>
+          <div class="div-nivel-stacks">
             <input type="radio" name="nivel" id="pleno" />
             <label for="pleno">Pleno</label>
           </div>
-          <div>
+          <div class="div-nivel-stacks">
             <input type="radio" name="nivel" id="senior" />
             <label for="senior">Senior</label>
           </div>
         </fieldset>
         <fieldset>
           <legend>Stacks</legend>
-          <div>
+          <div class="div-nivel-stacks">
             <input type="checkbox" name="stacks" id="html" />
             <label for="html">HTML</label>
           </div>
-          <div>
+          <div class="div-nivel-stacks">
             <input type="checkbox" name="stacks" id="css" />
             <label for="css">CSS</label>
           </div>
-          <div>
+          <div class="div-nivel-stacks">
             <input type="checkbox" name="stacks" id="js" />
             <label for="js">JavaScript</label>
           </div>
-          <div>
-            <input type="checkbox" name="stacks" id="ia"  />
+          <div class="div-nivel-stacks">
+            <input type="checkbox" name="stacks" id="ia" />
             <label for="ia">Desenvolvimento com IA</label>
           </div>
         </fieldset>
         <div>
-            <label for="escolaridade">Escolaridade</label>
-            <select name="escolaridade" id="escolaridade">
-                <option value="emi">Ensino médio incompleto</option>
-                <option value="emc">Ensino médio completo</option>
-                <option value="esi">Ensino superior incompleto</option>
-                <option value="esc">Ensino médio completo</option>
-                <option value="pg">Pós graduação</option>
-            </select>
+          <label for="escolaridade">Escolaridade</label>
+          <select name="escolaridade" id="escolaridade">
+            <option value="emi">Ensino médio incompleto</option>
+            <option value="emc">Ensino médio completo</option>
+            <option value="esi">Ensino superior incompleto</option>
+            <option value="esc">Ensino médio completo</option>
+            <option value="pg">Pós graduação</option>
+          </select>
         </div>
         <button type="submit">Criar conta</button>
       </form>

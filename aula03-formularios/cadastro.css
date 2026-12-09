@@ -4,7 +4,7 @@
    padding: 0; /* espaçamento interno */
    border: 0;  
    outline: 0;  /* linha fora da borda */
-   /* box-sizing: border-box; */
+   box-sizing: border-box;
    font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -13,26 +13,82 @@ body {
     background-color: #f6faf7;
 }
 
-form {
+main {
     /* margin: top right bottom left; */
     /* margin: top-bottom left-right; */
     /* margin: top left-right bottom; */
-    width: fit-content;
-    margin: 0 auto;
-    background-color: #f4f4f4;
-    border: 1px solid black;
+    /* width: fit-content; */
+    margin: 20px auto 0;
+    background-color: #fafafa;
+    border: 1px solid #dbe5dc;
     border-radius: 12px;
     padding: 16px 26px;
+    width: 40%;
+}
+
+.section-links ul {
+    list-style: none;
+}
+
+.section-links li {
+    display: inline;
+}
+
+.section-links a {
+    color: black;
+}
+
+.section-links li:nth-child(2) a {
+    text-decoration: none;
 }
 
 #titulo-form {
+    margin-bottom: 10px;
     font-weight: 600;
     font-size: 24px;
 }
 
 
-.field-dados-pessoais  label {
+.field-dados-pessoais  input, select {
     display: block;
+    width: 100%;
+    border: 1px solid #dbe5dc;
+    padding: 8px;
+    border-radius: 6px;
+    margin: 6px 0;
+
 }
+
+.field-dados-pessoais  input:focus {
+    outline: 1px solid #00452a;
+}
+
+.legend-nivel {
+    margin-bottom: 10px;
+}
+
+.div-nivel-stacks {
+    border: 1px solid #dbe5dc;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+
+button {
+    background-color: #00452a;
+    width: 100%;
+    color: #fff;
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #003420;
+}
+
+
 
 
